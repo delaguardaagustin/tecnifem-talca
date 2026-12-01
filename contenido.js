@@ -312,10 +312,13 @@
   selE && selE.addEventListener("change", function () { $("pd-dir-l").hidden = selE.value !== "Despacho a domicilio"; pintarCarro(); });
 
   /* ---------- carga ---------- */
-  fetch(PAGO_URL + "/estado").then(function (r) { return r.json(); }).then(function (d) { pagoActivo = !!(d && d.activo); modoPago(); }).catch(function () { modoPago(); });
   cargar("contenido/sitio.json").then(pintarTextos).catch(function () {});
   cargar("contenido/servicios.json").then(pintarServicios).catch(function () {});
-  Promise.all([cargar("contenido/tienda.json"), cargar("contenido/productos.json")])
-    .then(function (r) { pintarTienda(r[0], (r[1] && r[1].productos) || []); })
-    .catch(function () { var s = $("tienda"); if (s) s.hidden = true; });
+  // Desde el 01-12-2026 la página es una landing sin tienda: lo de la tienda solo corre si la sección existe.
+  if ($("tienda")) {
+    fetch(PAGO_URL + "/estado").then(function (r) { return r.json(); }).then(function (d) { pagoActivo = !!(d && d.activo); modoPago(); }).catch(function () { modoPago(); });
+    Promise.all([cargar("contenido/tienda.json"), cargar("contenido/productos.json")])
+      .then(function (r) { pintarTienda(r[0], (r[1] && r[1].productos) || []); })
+      .catch(function () { var s = $("tienda"); if (s) s.hidden = true; });
+  }
 })();
