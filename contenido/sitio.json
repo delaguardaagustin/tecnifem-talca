@@ -5,26 +5,26 @@
   "portada": {
     "etiqueta": "Gasfitería y calefont · Talca",
     "titulo": "Mujeres que *resuelven*",
-    "bajada": "Somos Tecnifem: reparamos fugas, calefont y redes de agua y gas en Talca y alrededores. Escríbenos y coordinamos la visita.",
+    "bajada": "Somos un equipo de mujeres gasfíter en Talca. Reparamos fugas, calefont y redes de agua y gas a domicilio. Mándanos una foto del problema y coordinamos la visita.",
     "foto": "assets/fotos/trabajo-demolicion.jpg",
     "foto2": "assets/fotos/calefont-revision.jpg"
   },
   "nosotros": {
     "titulo": "Hecho *por mujeres*",
-    "texto": "Tecnifem es un equipo de mujeres gasfíter en Talca. Sus clientes destacan en Google la rapidez, el buen trato y que les explican cada detalle del trabajo.",
+    "texto": "Somos un equipo de mujeres gasfíter en Talca. Llegamos a tu casa, revisamos con calma y te explicamos qué pasó y cómo lo vamos a resolver, antes de empezar.",
     "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
     "puntos": [
       {
-        "titulo": "Respuesta rápida.",
-        "texto": "Resuelven en poco tiempo, según sus opiniones en Google."
+        "titulo": "Respondemos rápido.",
+        "texto": "Es lo que más destacan nuestros clientes en Google."
       },
       {
         "titulo": "Te explicamos todo.",
-        "texto": "Qué pasó, cómo se arregló y cómo evitar que vuelva a pasar."
+        "texto": "Qué pasó, cómo lo arreglamos y cómo evitar que vuelva a pasar."
       },
       {
         "titulo": "Trabajo prolijo.",
-        "texto": "Dejamos funcionando y limpio."
+        "texto": "Lo dejamos funcionando y el lugar limpio."
       }
     ]
   },
@@ -34,8 +34,8 @@
       "texto": "Cuéntanos qué pasa: una fuga, un destape, el calefont. Si puedes, manda una foto."
     },
     {
-      "titulo": "Te damos una respuesta",
-      "texto": "Revisamos tu caso y coordinamos la visita a tu domicilio."
+      "titulo": "Te orientamos y agendamos",
+      "texto": "Revisamos tu caso y coordinamos el día y la hora de la visita."
     },
     {
       "titulo": "Lo dejamos funcionando",
@@ -127,19 +127,27 @@
   "preguntas": [
     {
       "pregunta": "¿Cómo pido una visita?",
-      "respuesta": "Por WhatsApp al +56 9 4521 3431. Cuéntanos el problema y, si puedes, envía una foto."
+      "respuesta": "Escríbenos por WhatsApp al +56 9 4521 3431, cuéntanos qué pasa y, si puedes, envía una foto. Con eso te orientamos y agendamos."
     },
     {
       "pregunta": "¿En qué zona atienden?",
-      "respuesta": "En Talca y alrededores. Escríbenos con tu comuna y te confirmamos."
+      "respuesta": "En Talca y alrededores. Escríbenos con tu comuna o sector y te confirmamos."
     },
     {
       "pregunta": "¿Atienden urgencias?",
-      "respuesta": "Escríbenos o llama y te decimos cuándo podemos ir."
+      "respuesta": "Escríbenos o llámanos: según la agenda del día te decimos a qué hora podemos ir. Atendemos de lunes a viernes hasta la noche y el sábado en la mañana."
+    },
+    {
+      "pregunta": "¿Me pueden orientar antes de ir?",
+      "respuesta": "Sí. Con una foto o una llamada muchas veces te decimos qué revisar, y si hace falta la visita, la coordinamos."
     },
     {
       "pregunta": "¿Cuánto cuesta?",
-      "respuesta": "Depende del trabajo. Te damos el presupuesto al revisar tu caso."
+      "respuesta": "Depende del trabajo. Te damos el presupuesto al revisar tu caso, antes de empezar."
+    },
+    {
+      "pregunta": "¿Trabajan con empresas o instituciones?",
+      "respuesta": "Sí. Hacemos trabajos de agua y gas para empresas e instituciones, también por Mercado Público. Escríbenos y te cotizamos."
     }
   ],
   "contacto": {

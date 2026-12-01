@@ -1,12 +1,12 @@
 {
   "titulo": "Lo que *hacemos*",
-  "bajada": "Elige el trabajo que necesitas y te dejamos el mensaje listo para WhatsApp.",
-  "nota": "El valor depende del trabajo; se informa al revisar tu caso por WhatsApp.",
+  "bajada": "Elige lo que necesitas y te dejamos el mensaje listo para enviarlo por WhatsApp.",
+  "nota": "El valor depende del trabajo: te lo informamos por WhatsApp al revisar tu caso, antes de empezar.",
   "servicios": [
     {
       "nombre": "Reparaciones generales de agua",
       "categoria": "Fugas y reparaciones",
-      "descripcion": "Reparaciones e instalaciones de agua en casas, departamentos y locales.",
+      "descripcion": "Arreglos e instalaciones de agua en casas, departamentos y locales.",
       "foto": "assets/fotos/trabajo-demolicion.jpg",
       "video": "",
       "destacado": true,
@@ -15,7 +15,7 @@
     {
       "nombre": "Reparación y mantención de calefont",
       "categoria": "Calefont y gas",
-      "descripcion": "Revisión, mantención y reparación de calefont para que vuelva a funcionar seguro.",
+      "descripcion": "Revisamos, mantenemos y reparamos tu calefont para que vuelva a funcionar seguro.",
       "foto": "assets/fotos/calefont-revision.jpg",
       "video": "https://www.instagram.com/reel/DbYllBgxtsR/",
       "destacado": true,
@@ -24,7 +24,7 @@
     {
       "nombre": "Reparación de fugas visibles",
       "categoria": "Fugas y reparaciones",
-      "descripcion": "Reparamos filtraciones a la vista en llaves, cañerías y artefactos.",
+      "descripcion": "Filtraciones a la vista en llaves, cañerías y artefactos: las ubicamos y las reparamos.",
       "foto": "assets/fotos/trabajo-desague.jpg",
       "video": "",
       "destacado": true,
@@ -33,7 +33,7 @@
     {
       "nombre": "Instalación de redes de gas",
       "categoria": "Calefont y gas",
-      "descripcion": "Instalación de redes de gas para artefactos del hogar o del local.",
+      "descripcion": "Instalamos redes de gas para los artefactos de tu casa o tu local.",
       "foto": "assets/fotos/trabajo-calefont-gas.jpg",
       "video": "https://www.instagram.com/reel/DZ_D29Xxso9/",
       "destacado": true,
@@ -42,7 +42,7 @@
     {
       "nombre": "Instalación de redes de agua",
       "categoria": "Redes de agua",
-      "descripcion": "Instalación de redes de agua fría y caliente.",
+      "descripcion": "Instalamos redes de agua fría y caliente.",
       "foto": "assets/fotos/canerias-calefont.jpg",
       "video": "",
       "destacado": true,
@@ -51,7 +51,7 @@
     {
       "nombre": "Adecuaciones para personas con movilidad reducida",
       "categoria": "Accesibilidad",
-      "descripcion": "Adaptamos baños y artefactos sanitarios para personas con movilidad reducida.",
+      "descripcion": "Adaptamos baños y artefactos sanitarios para que sean seguros y fáciles de usar.",
       "foto": "",
       "video": "",
       "destacado": true,
