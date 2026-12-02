@@ -89,6 +89,9 @@ header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 6px 18px -1
 .nosotros p{color:var(--suave);margin:16px 0 20px}
 .lista{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:14px}
 .lista li{display:flex;gap:12px;align-items:flex-start}
+.cita{margin:0 0 28px;padding:16px 20px;border-left:4px solid var(--rayo);background:var(--blanco);border-radius:0 var(--radio) var(--radio) 0}
+.cita p{margin:0;font-family:var(--display);font-size:1.25rem;line-height:1.3;color:var(--tinta)}
+.cita cite{display:block;margin-top:6px;font-style:normal;font-size:.9rem;color:var(--suave)}
 .lista svg{width:24px;height:24px;flex:none;margin-top:2px;stroke:var(--azul);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;background:var(--azul-claro);border-radius:50%;padding:4px}
 .pasos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:p}
 .pasos li{counter-increment:p;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);padding:20px 20px}
@@ -185,7 +188,7 @@ html.bloqueo{overflow:hidden}
 </style>
 </head>
 <body>
-<div class="muestra"><div><span><b>Página de muestra hecha para Tecnifem por SENTRY-CODE.</b> Con panel para editarla ustedes mismas.</span><a href="https://wa.me/56974479565?text=Hola%20Agust%C3%ADn%2C%20vi%20la%20p%C3%A1gina%20de%20muestra%20de%20Tecnifem" target="_blank" rel="noopener">Quiero mi página</a></div></div>
+<div class="muestra"><div><span><b>Página de muestra hecha para Tecnifem por SENTRY-CODE.</b></span><a href="https://wa.me/56974479565?text=Hola%20Agust%C3%ADn%2C%20vi%20la%20p%C3%A1gina%20de%20muestra%20de%20Tecnifem" target="_blank" rel="noopener">Quiero mi página</a></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 1.800a8.200 8.200 0 1 1-4.300 15.200l-.300-.200-2.900.800.800-2.800-.200-.300A8.200 8.200 0 0 1 12 3.800Zm-3.200 3.900c-.200 0-.500.100-.700.400-.300.300-1 1-1 2.300 0 1.400 1 2.700 1.100 2.900.100.200 2 3.100 4.900 4.300 2.400 1 2.900.800 3.400.700.500-.100 1.700-.700 1.900-1.300.200-.700.200-1.200.200-1.300-.100-.100-.300-.200-.600-.300l-2-.900c-.300-.100-.500-.200-.700.100l-.900 1.100c-.200.200-.300.200-.600.100-.300-.200-1.200-.500-2.300-1.400-.900-.800-1.400-1.700-1.600-2-.200-.300 0-.500.100-.600l.400-.500c.200-.200.200-.300.300-.500.100-.200 0-.400 0-.500l-.900-2.200c-.200-.500-.400-.400-.600-.400h-.400Z"/></symbol>
 <symbol id="tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
@@ -223,7 +226,7 @@ html.bloqueo{overflow:hidden}
       <span class="ojo" id="c-ojo">Servicios integrales</span>
       <h1 id="c-titulo">Gasfitería en <em>general</em></h1>
       <ul class="confianza" id="c-confianza" hidden></ul>
-      <p id="c-bajada">Fugas, calefont, redes de agua y gas, artefactos sanitarios y destapes, a domicilio en Talca y alrededores. Mándanos una foto del problema y coordinamos la visita.</p>
+      <p id="c-bajada">¿Una fuga, el calefont que no prende o un desagüe tapado? Mándanos una foto por WhatsApp: te decimos qué puede ser y coordinamos la visita a tu casa, en Talca y alrededores.</p>
       <div class="botones">
         <a class="btn btn-rayo" href="https://wa.me/56945213431?text=Hola%2C%20tengo%20una%20urgencia%20y%20necesito%20ayuda%20hoy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Urgencia hoy</a>
         <a class="btn" href="https://wa.me/56945213431?text=Hola%2C%20quiero%20cotizar%20un%20trabajo.%20Les%20env%C3%ADo%20una%20foto%20del%20problema." target="_blank" rel="noopener">Cotizar con una foto</a>
@@ -256,19 +259,20 @@ html.bloqueo{overflow:hidden}
   <div class="aparece">
     <span class="ojo">Nosotras</span>
     <h2 id="n-titulo">Quiénes <em>somos</em></h2>
-    <p id="n-texto">Tecnifem es un equipo de mujeres gasfíter de Talca. Trabajamos con agua, gas y calefont en casas, departamentos, locales, empresas e instituciones. Queremos que entiendas lo que pasa en tu casa: te explicamos el problema, cómo lo resolvemos y cómo cuidar tus instalaciones para que no vuelva a pasar.</p>
-    <ul class="lista" id="n-puntos"><li><svg aria-hidden="true"><use href="#ok"/></svg><span><b>Respuesta rápida.</b> Resuelven en poco tiempo, según sus opiniones en Google.</span></li></ul>
+    <p id="n-texto">Somos Tecnifem, mujeres gasfíter de Talca. Sabemos que no es fácil dejar entrar a tu casa a alguien que no conoces. Por eso trabajamos con calma y con respeto: te explicamos qué pasa con palabras simples, cómo lo vamos a resolver y qué puedes hacer para que no vuelva a pasar. Atendemos casas, departamentos, empresas e instituciones.</p>
+    <ul class="lista" id="n-puntos"><li><svg aria-hidden="true"><use href="#ok"/></svg><span><b>Tu casa en manos seguras.</b> Así lo cuentan nuestros clientes en Google: trato amable, responsable y cuidadoso.</span></li></ul>
+    <blockquote class="cita"><p>«Dejé mi hogar en manos seguras.»</p><cite>Josefa F., en Google</cite></blockquote>
     <a class="btn btn-wa" href="https://wa.me/56945213431?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20un%20gasf%C3%ADter" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir visita por WhatsApp</a>
   </div>
 </div></section>
 
 <section id="pasos"><div class="wrap">
   <div class="cab aparece"><div><span class="ojo">Así de simple</span><h2>Cómo <em>trabajamos</em></h2></div><p>Todo se coordina por WhatsApp o por teléfono.</p></div>
-  <ol class="pasos aparece" id="p-pasos"><li><h3>Nos escribes o llamas</h3><p>Cuéntanos qué pasa y, si puedes, manda una foto.</p></li><li><h3>Coordinamos la visita</h3><p>Revisamos tu caso y vamos a tu domicilio.</p></li><li><h3>Lo dejamos funcionando</h3><p>Hacemos el trabajo y te explicamos qué se hizo.</p></li></ol>
+  <ol class="pasos aparece" id="p-pasos"><li><h3>Nos escribes o llamas</h3><p>Cuéntanos qué pasa y, si puedes, manda una foto.</p></li><li><h3>Coordinamos la visita</h3><p>Revisamos tu caso y vamos a tu domicilio.</p></li><li><h3>Lo dejamos funcionando</h3><p>Hacemos el trabajo, te explicamos qué se hizo y te dejamos consejos para cuidarlo.</p></li></ol>
 </div></section>
 
 <section id="opiniones" class="gris"><div class="wrap">
-  <div class="cab aparece"><div><span class="ojo">Opiniones</span><h2>Lo que dicen <em>sus clientes</em></h2></div><p>Opiniones publicadas en la ficha de Google del negocio.</p></div>
+  <div class="cab aparece"><div><span class="ojo">Opiniones</span><h2>Lo que dicen <em>nuestros clientes</em></h2></div><p>Opiniones reales de nuestra ficha de Google.</p></div>
   <div class="resenas aparece" id="r-lista"><div class="nota-g"><b class="r-nota">5,0</b><span class="est">★★★★★</span><span><span class="r-cant">20</span> opiniones en Google</span></div></div>
 </div></section>
 
@@ -393,7 +397,7 @@ html.bloqueo{overflow:hidden}
   }
 })();
 </script>
-<script>window.ASISTENTE = {"negocio": "Tecnifem", "persona": "Tecnifem", "wa": "56945213431", "boton": "¿Qué problema tienes?", "saludo": "Hola, soy el asistente de Tecnifem, mujeres que resuelven. ¿Qué necesitas?", "cuando": [{"t": "Hoy mismo", "m": "Lo necesito hoy."}, {"t": "Mañana", "m": "Lo necesito mañana."}, {"t": "Esta semana", "m": "Lo necesito esta semana."}, {"t": "Solo quiero cotizar", "m": "Por ahora solo quiero cotizar."}], "servicios": [{"n": "Fugas y reparaciones", "info": "Fugas, llaves, sifones, estanques de WC, destapes e instalación de artefactos sanitarios.", "opts": [], "kw": "gasfiter|arregl|repar|fuga|llave|sifon|wc|estanque|destap"}, {"n": "Calefont y gas", "info": "Reparación y mantención de calefont, redes de gas, medición de presión y planos de gas.", "opts": [], "kw": "calefon|agua caliente|termo|piloto|gas"}, {"n": "Redes de agua", "info": "Instalación y modificación de redes de agua en PPR, cobre y PVC.", "opts": [], "kw": "red|cañer|caner|ppr|cobre|pvc|soldadura"}, {"n": "Accesibilidad", "info": "Adecuaciones de baños y barras de seguridad para personas con movilidad reducida o discapacidad sensorial.", "opts": [], "kw": "barra|movilidad|discapacidad|adulto mayor|accesib"}, {"n": "Repuestos", "info": "Mándanos por WhatsApp una foto del repuesto o de tu calefont y te asesoramos para elegir el correcto.", "opts": [], "kw": "repuesto|producto|comprar|venden"}], "faq": [{"pri": true, "kw": "precio|valor|cuanto|costo|cobra|sale|presupuesto|cotiz", "r": "El valor depende del trabajo. Cuéntame qué pasa y te dejo el mensaje listo para pedir el presupuesto."}, {"kw": "donde|direccion|ubicacion|comuna|zona|sector|llegan|van a", "r": "Atendemos en Talca y alrededores. Escríbenos con tu comuna y te confirmamos."}, {"kw": "horario|hora|abren|atienden|sabado|domingo|noche|urgencia|emergencia|24", "r": "Atendemos los lunes de 10:00 a 23:00, de martes a viernes de 10:00 a 22:00 y los sábados de 10:00 a 12:00."}, {"kw": "pago|transferencia|efectivo|tarjeta|boleta|factura", "r": "La forma de pago se coordina directamente por WhatsApp."}, {"kw": "mujer|mujeres|chica|señora|femenin", "r": "Sí, Tecnifem es un equipo de mujeres gasfíter: mujeres que resuelven."}, {"kw": "garantia|seguro|confianza|quien|experiencia", "r": "Tecnifem tiene 5,0 en Google con 20 opiniones. Sus clientes destacan la rapidez, el buen trato y el profesionalismo."}]};</script>
+<script>window.ASISTENTE = {"negocio": "Tecnifem", "persona": "Tecnifem", "wa": "56945213431", "boton": "¿Qué problema tienes?", "saludo": "Hola 👋 Cuéntanos qué pasa y te dejamos el mensaje listo para enviarlo por WhatsApp.", "cuando": [{"t": "Hoy mismo", "m": "Lo necesito hoy."}, {"t": "Mañana", "m": "Lo necesito mañana."}, {"t": "Esta semana", "m": "Lo necesito esta semana."}, {"t": "Solo quiero cotizar", "m": "Por ahora solo quiero cotizar."}], "servicios": [{"n": "Fugas y reparaciones", "info": "Fugas, llaves, sifones, estanques de WC, destapes e instalación de artefactos sanitarios.", "opts": [], "kw": "gasfiter|arregl|repar|fuga|llave|sifon|wc|estanque|destap"}, {"n": "Calefont y gas", "info": "Reparación y mantención de calefont, redes de gas, medición de presión y planos de gas.", "opts": [], "kw": "calefon|agua caliente|termo|piloto|gas"}, {"n": "Redes de agua", "info": "Instalación y modificación de redes de agua en PPR, cobre y PVC.", "opts": [], "kw": "red|cañer|caner|ppr|cobre|pvc|soldadura"}, {"n": "Accesibilidad", "info": "Adecuaciones de baños y barras de seguridad para personas con movilidad reducida o discapacidad sensorial.", "opts": [], "kw": "barra|movilidad|discapacidad|adulto mayor|accesib"}, {"n": "Repuestos", "info": "Mándanos por WhatsApp una foto del repuesto o de tu calefont y te asesoramos para elegir el correcto.", "opts": [], "kw": "repuesto|producto|comprar|venden"}], "faq": [{"pri": true, "kw": "precio|valor|cuanto|costo|cobra|sale|presupuesto|cotiz", "r": "El valor depende del trabajo. Cuéntame qué pasa y te dejo el mensaje listo para pedir el presupuesto."}, {"kw": "donde|direccion|ubicacion|comuna|zona|sector|llegan|van a", "r": "Atendemos en Talca y alrededores. Escríbenos con tu comuna y te confirmamos."}, {"kw": "horario|hora|abren|atienden|sabado|domingo|noche|urgencia|emergencia|24", "r": "Atendemos los lunes de 10:00 a 23:00, de martes a viernes de 10:00 a 22:00 y los sábados de 10:00 a 12:00."}, {"kw": "pago|transferencia|efectivo|tarjeta|boleta|factura", "r": "La forma de pago se coordina directamente por WhatsApp."}, {"kw": "mujer|mujeres|chica|señora|femenin", "r": "Sí, Tecnifem es un equipo de mujeres gasfíter: mujeres que resuelven."}, {"kw": "garantia|seguro|confianza|quien|experiencia", "r": "Tecnifem tiene 5,0 en Google con 20 opiniones. Nuestros clientes destacan la rapidez, el buen trato y el profesionalismo."}]};</script>
 <script src="asistente.js" defer></script>
 <script src="contenido.js?v=9" defer></script>
 <!-- contador de visitas -->

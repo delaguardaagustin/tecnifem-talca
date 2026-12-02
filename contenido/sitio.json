@@ -5,27 +5,27 @@
   "portada": {
     "etiqueta": "Servicios integrales",
     "titulo": "Gasfitería en *general*",
-    "bajada": "Fugas, calefont, redes de agua y gas, artefactos sanitarios y destapes, a domicilio en Talca y alrededores. Mándanos una foto del problema y coordinamos la visita.",
+    "bajada": "¿Una fuga, el calefont que no prende o un desagüe tapado? Mándanos una foto por WhatsApp: te decimos qué puede ser y coordinamos la visita a tu casa, en Talca y alrededores.",
     "foto": "assets/fotos/trabajo-demolicion.jpg",
     "foto2": "assets/fotos/calefont-revision.jpg",
     "eslogan": "Mujeres que resuelven"
   },
   "nosotros": {
     "titulo": "Quiénes *somos*",
-    "texto": "Tecnifem es un equipo de mujeres gasfíter de Talca. Trabajamos con agua, gas y calefont en casas, departamentos, locales, empresas e instituciones. Queremos que entiendas lo que pasa en tu casa: te explicamos el problema, cómo lo resolvemos y cómo cuidar tus instalaciones para que no vuelva a pasar.",
+    "texto": "Somos Tecnifem, mujeres gasfíter de Talca. Sabemos que no es fácil dejar entrar a tu casa a alguien que no conoces. Por eso trabajamos con calma y con respeto: te explicamos qué pasa con palabras simples, cómo lo vamos a resolver y qué puedes hacer para que no vuelva a pasar. Atendemos casas, departamentos, empresas e instituciones.",
     "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
     "puntos": [
       {
-        "titulo": "Equipo de mujeres.",
-        "texto": "Gasfíter mujeres, con el trato cercano que destacan nuestros clientes en Google."
+        "titulo": "Tu casa en manos seguras.",
+        "texto": "Así lo cuentan nuestros clientes en Google: trato amable, responsable y cuidadoso."
       },
       {
-        "titulo": "Hogares y empresas.",
-        "texto": "Atendemos casas y departamentos, y también empresas e instituciones."
+        "titulo": "Te explicamos todo.",
+        "texto": "Antes de empezar sabes qué pasa, qué vamos a hacer y cuánto cuesta."
       },
       {
-        "titulo": "Te enseñamos a cuidar tu casa.",
-        "texto": "Te damos consejos para que el problema no se repita."
+        "titulo": "Te orientamos aunque no vayamos.",
+        "texto": "Muchas veces, con una foto o una llamada, te decimos qué revisar y se resuelve ahí mismo."
       }
     ]
   },
@@ -40,7 +40,7 @@
     },
     {
       "titulo": "Lo dejamos funcionando",
-      "texto": "Hacemos el trabajo y te explicamos qué se hizo."
+      "texto": "Hacemos el trabajo, te explicamos qué se hizo y te dejamos consejos para cuidarlo."
     }
   ],
   "videos": {
