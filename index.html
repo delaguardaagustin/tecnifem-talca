@@ -56,7 +56,8 @@ section{padding:56px 0}
 header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 6px 18px -16px rgba(0,0,0,.5)}
 .nav{display:flex;align-items:center;gap:22px;min-height:78px}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-width:0}
-.marca img{height:56px;width:auto}
+.marca img{height:48px;width:auto}
+.marca-t{display:grid;gap:4px;line-height:1}.marca-t b{font:900 1.55rem/1 var(--display);letter-spacing:.02em;color:var(--navy)}.marca-t b span{color:var(--azul)}.marca-t i{font:italic 600 .9rem/1.1 var(--font);color:var(--suave)}
 .marca small{display:block;font:600 .74rem/1.3 var(--font);color:var(--suave);border-left:1px solid var(--linea);padding-left:12px}
 .marca small b{display:block;color:var(--azul);font-style:italic;font-weight:700}
 .nav-tel{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
@@ -108,7 +109,7 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font:400 1.6rem/1 var(--font);color:var(--azul)}
 details[open] summary::after{content:"–"}
 details p{margin:0;padding:0 20px 18px;color:var(--suave)}
-.contacto{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.contacto{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
 .datos{display:grid;gap:16px;margin:24px 0}
 .dato{display:flex;gap:14px;align-items:flex-start}
 .dato svg{width:42px;height:42px;flex:none;padding:10px;border-radius:12px;background:var(--azul-claro);stroke:var(--azul);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -148,7 +149,7 @@ footer small{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:16px
   .nosotros,.preguntas,.contacto{grid-template-columns:1fr}.resenas{grid-template-columns:1fr}.pasos{grid-template-columns:1fr}
 }
 @media (max-width:640px){
-  section{padding:40px 0}.nav{min-height:64px}.nav .btn{display:none}.marca small{display:none}.marca img{height:46px}
+  section{padding:40px 0}.nav{min-height:64px}.nav .btn{display:none}.marca img{height:40px}.marca-t b{font-size:1.3rem}.marca-t i{font-size:.8rem}
   .botones .btn{flex:1 1 100%}.nosotros .logo-c{left:10px;width:120px}footer .wrap{grid-template-columns:1fr}
   .wa-flot{display:none}.fab{bottom:calc(68px + env(safe-area-inset-bottom,0px))!important;min-height:50px;padding:0 16px;font-size:.93rem}.asis{bottom:calc(128px + env(safe-area-inset-bottom,0px))!important;max-height:calc(100dvh - 150px)!important}
   .barra-movil{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;box-shadow:0 -8px 20px -12px rgba(0,0,0,.5)}
@@ -159,6 +160,12 @@ footer small{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:16px
 .s-media{aspect-ratio:16/8}.s-item{padding-bottom:16px}
 @media (max-width:640px){.s-grilla{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}.s-item{scroll-snap-align:start}.pasos{gap:10px}.pasos li{padding:16px}.nosotros .foto img#n-foto{aspect-ratio:16/10}.cierre{padding:40px 0}.cierre .tel{text-align:left}.cierre .btn{width:100%}}
 /* Ventana de bienvenida (pop-up): una vez por sesión */
+.cot{border:0;padding:0;margin:auto;background:transparent;max-width:none;max-height:none;overflow:visible}
+.cot::backdrop{background:rgba(13,15,18,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.cot form{position:relative;width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;border-top:6px solid var(--rayo)}
+.cot h3{padding-right:48px}.cot .pop-x{top:14px;right:14px}
+.cot-serv{margin:-4px 0 14px;padding:10px 12px;border-radius:10px;background:var(--azul-claro);color:var(--navy);font-weight:600;font-size:.92rem}
+footer .redes{display:flex;gap:10px}footer .redes a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff}footer .redes a:hover{background:var(--azul);color:#fff}footer .redes svg{width:22px;height:22px;fill:currentColor}
 .pop{border:0;padding:0;margin:auto;background:transparent;max-width:none;max-height:none;overflow:visible}
 .pop::backdrop{background:rgba(13,15,18,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 .pop-c{position:relative;width:min(760px,calc(100vw - 32px));display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(0,0,0,.7);border-top:6px solid var(--rayo)}
@@ -199,7 +206,7 @@ html.bloqueo{overflow:hidden}
 
 <header>
   <div class="wrap nav">
-    <a class="marca" href="#inicio" aria-label="Tecnifem, inicio"><img src="assets/logo-tecnifem.png" alt="Tecnifem" width="72" height="56"><small><b>Mujeres que resuelven</b>Agua, gas y calefont · Talca</small></a>
+    <a class="marca" href="#inicio" aria-label="Tecnifem, inicio"><img src="assets/logo-figuras.png" alt="" width="74" height="48"><span class="marca-t"><b>TECNI<span>FEM</span></b><i>Mujeres que resuelven</i></span></a>
     <nav class="menu" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#nosotros">Nosotras</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
     <a class="nav-tel" href="tel:+56945213431"><svg aria-hidden="true"><use href="#tel"/></svg><span><small>Llámenos o escríbanos</small><b>+56 9 4521 3431</b></span></a>
     <a class="btn btn-wa" href="https://wa.me/56945213431?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20ayuda" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
@@ -212,11 +219,11 @@ html.bloqueo{overflow:hidden}
 <section class="portada" style="padding:0">
   <div class="wrap">
     <div>
-      <span class="lema"><span id="c-eslogan">Hecho por mujeres</span></span>
-      <span class="ojo" id="c-ojo">Gasfitería y calefont · Talca</span>
-      <h1 id="c-titulo">Mujeres que <em>resuelven</em></h1>
+      <span class="lema"><span id="c-eslogan">Mujeres que resuelven</span></span>
+      <span class="ojo" id="c-ojo">Servicios integrales</span>
+      <h1 id="c-titulo">Gasfitería en <em>general</em></h1>
       <ul class="confianza" id="c-confianza" hidden></ul>
-      <p id="c-bajada">Somos un equipo de mujeres gasfíter en Talca. Reparamos fugas, calefont y redes de agua y gas a domicilio. Mándanos una foto del problema y coordinamos la visita.</p>
+      <p id="c-bajada">Fugas, calefont, redes de agua y gas, artefactos sanitarios y destapes, a domicilio en Talca y alrededores. Mándanos una foto del problema y coordinamos la visita.</p>
       <div class="botones">
         <a class="btn btn-rayo" href="https://wa.me/56945213431?text=Hola%2C%20tengo%20una%20urgencia%20y%20necesito%20ayuda%20hoy" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Urgencia hoy</a>
         <a class="btn" href="https://wa.me/56945213431?text=Hola%2C%20quiero%20cotizar%20un%20trabajo.%20Les%20env%C3%ADo%20una%20foto%20del%20problema." target="_blank" rel="noopener">Cotizar con una foto</a>
@@ -248,8 +255,8 @@ html.bloqueo{overflow:hidden}
   </div>
   <div class="aparece">
     <span class="ojo">Nosotras</span>
-    <h2 id="n-titulo">Hecho <em>por mujeres</em></h2>
-    <p id="n-texto">Somos un equipo de mujeres gasfíter en Talca. Llegamos a tu casa, revisamos con calma y te explicamos qué pasó y cómo lo vamos a resolver, antes de empezar.</p>
+    <h2 id="n-titulo">Quiénes <em>somos</em></h2>
+    <p id="n-texto">Tecnifem es un equipo de mujeres gasfíter de Talca. Trabajamos con agua, gas y calefont en casas, departamentos, locales, empresas e instituciones. Queremos que entiendas lo que pasa en tu casa: te explicamos el problema, cómo lo resolvemos y cómo cuidar tus instalaciones para que no vuelva a pasar.</p>
     <ul class="lista" id="n-puntos"><li><svg aria-hidden="true"><use href="#ok"/></svg><span><b>Respuesta rápida.</b> Resuelven en poco tiempo, según sus opiniones en Google.</span></li></ul>
     <a class="btn btn-wa" href="https://wa.me/56945213431?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20un%20gasf%C3%ADter" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir visita por WhatsApp</a>
   </div>
@@ -274,19 +281,8 @@ html.bloqueo{overflow:hidden}
       <div class="dato"><svg aria-hidden="true"><use href="#reloj"/></svg><div><b id="c-hor1">Lunes, 10:00 a 23:00</b><span id="c-hor2">Martes a viernes, 10:00 a 22:00 · Sábado, 10:00 a 12:00</span></div></div>
       <div class="dato"><svg aria-hidden="true"><use href="#pin"/></svg><div><b>Atención a domicilio</b><span id="c-zona">Talca</span></div></div>
     </div>
-    <iframe class="mapa" title="Mapa de la zona de atención de Tecnifem" loading="lazy" src="https://www.google.com/maps?q=Talca%2C%20Chile&z=12&output=embed"></iframe>
   </div>
-  <form id="fCot" class="aparece" novalidate>
-    <h3>Pide tu visita</h3>
-    <label>Tu nombre<input id="cNombre" autocomplete="name"></label>
-    <label>¿Qué necesitas?
-      <select id="cServ"><option value="">— Elige uno —</option><option>Fugas y reparaciones</option><option>Calefont y gas</option><option>Redes de agua</option><option>Accesibilidad</option><option>Repuestos</option><option>Otro trabajo</option></select></label>
-    <label>Comuna o dirección<input id="cDir" placeholder="Ej: Talca, sector oriente"></label>
-    <label>Cuéntanos más (opcional)<textarea id="cMsg"></textarea></label>
-    <p class="aviso" id="cAviso" role="status"></p>
-    <button class="btn btn-wa" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar por WhatsApp</button>
-    <small>Se abre WhatsApp con el mensaje listo. Esta página no guarda tus datos.</small>
-  </form>
+  <iframe class="mapa aparece" title="Mapa de la zona de atención de Tecnifem" loading="lazy" src="https://www.google.com/maps?q=Talca%2C%20Chile&z=12&output=embed"></iframe>
 </div></section>
 
 <section id="preguntas" class="gris"><div class="wrap preguntas">
@@ -310,7 +306,7 @@ html.bloqueo{overflow:hidden}
 <footer><div class="wrap">
   <div class="col"><img class="logo-f" src="assets/logo-tecnifem.png" alt="Tecnifem" loading="lazy"><p>Mujeres que resuelven. Agua, gas y calefont en Talca y alrededores, a domicilio.</p></div>
   <div class="col"><h4>Te ayudamos</h4><a href="tel:+56945213431">+56 9 4521 3431</a><a href="https://wa.me/56945213431" target="_blank" rel="noopener">WhatsApp</a><span>Talca y alrededores, a domicilio</span></div>
-  <div class="col"><h4>Síguenos</h4><a href="https://www.instagram.com/tecnifem.cl/" target="_blank" rel="noopener">Instagram @tecnifem.cl</a><a id="c-tiktok" href="https://www.tiktok.com/@tecnifem.cl" target="_blank" rel="noopener">TikTok @tecnifem.cl</a></div>
+  <div class="col"><h4>Síguenos</h4><div class="redes"><a href="https://www.instagram.com/tecnifem.cl/" target="_blank" rel="noopener" aria-label="Instagram de Tecnifem" title="Instagram @tecnifem.cl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 3.6c2.7 0 3 0 4.1.1 2.7.1 3.9 1.4 4 4 .1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.6-1.3 3.9-4 4-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-3.9-1.4-4-4-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1c.1-2.6 1.3-3.9 4-4 1.1-.1 1.4-.1 4.1-.1ZM12 2c-2.7 0-3.1 0-4.2.1C4.2 2.2 2.3 4.2 2.1 7.8 2 8.9 2 9.3 2 12s0 3.1.1 4.2c.2 3.6 2.2 5.5 5.7 5.7 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.2 5.5-2.2 5.7-5.7.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.2-3.6-2.1-5.5-5.7-5.7C15.1 2 14.7 2 12 2Z"/></svg></a><a id="c-tiktok" href="https://www.tiktok.com/@tecnifem.cl" target="_blank" rel="noopener" aria-label="TikTok de Tecnifem" title="TikTok @tecnifem.cl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.8 2.8 0 1 1-2-2.7V9.3a6.1 6.1 0 1 0 5.3 6V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4V2Z"/></svg></a></div></div>
   <small>&copy; <span id="y"></span> Tecnifem · Talca, Chile</small>
 </div></footer>
 
@@ -320,12 +316,28 @@ html.bloqueo{overflow:hidden}
 </div>
 <a class="fab" href="https://wa.me/56945213431?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20necesito%20un%20gasf%C3%ADter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/></svg><span class="fab-txt">¿Qué problema tienes?</span></a>
 
+<dialog class="cot" id="cot" aria-labelledby="cot-tit">
+  <form id="fCot" novalidate>
+    <button class="pop-x" type="button" id="cot-x" aria-label="Cerrar">&times;</button>
+    <h3 id="cot-tit">Cotiza por WhatsApp</h3>
+    <p class="cot-serv" id="cot-serv" hidden></p>
+    <label>Tu nombre<input id="cNombre" autocomplete="name"></label>
+    <label>¿Qué necesitas?
+      <select id="cServ"><option value="">— Elige uno —</option><option>Fugas y reparaciones</option><option>Calefont y gas</option><option>Redes de agua</option><option>Accesibilidad</option><option>Repuestos</option><option>Otro trabajo</option></select></label>
+    <label>Comuna o dirección<input id="cDir" placeholder="Ej: Talca, sector oriente"></label>
+    <label>Cuéntanos más (opcional)<textarea id="cMsg"></textarea></label>
+    <p class="aviso" id="cAviso" role="status"></p>
+    <button class="btn btn-wa" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Enviar por WhatsApp</button>
+    <small>Se abre WhatsApp con el mensaje listo. Esta página no guarda tus datos.</small>
+  </form>
+</dialog>
+
 <dialog class="pop" id="pop" aria-labelledby="pop-tit" aria-describedby="pop-txt">
   <div class="pop-c">
     <button class="pop-x" type="button" aria-label="Cerrar la ventana">&times;</button>
     <figure class="pop-f"><img src="assets/fotos/trabajo-calefont-gas.jpg" alt="" loading="lazy"><span class="lema">Mujeres que resuelven</span></figure>
     <div class="pop-t">
-      <h2 id="pop-tit">¿Fuga, calefont o <em>gas?</em></h2>
+      <h2 id="pop-tit">¿Necesitas un gasfíter <em>confiable?</em></h2>
       <p id="pop-txt">Mándanos una foto del problema por WhatsApp y coordinamos la visita en Talca y alrededores.</p>
       <div class="pop-acc">
         <a class="btn btn-wa" href="https://wa.me/56945213431?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web.%20Les%20env%C3%ADo%20una%20foto%20del%20problema%3A%20" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribir por WhatsApp</a>
@@ -340,12 +352,20 @@ html.bloqueo{overflow:hidden}
 (function(){
   var WA="56945213431";
   function abrir(m){window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank","noopener")}
-  var f=document.getElementById("fCot");
+  var f=document.getElementById("fCot"),cot=document.getElementById("cot"),servElegido="";
+  window.abrirCotizar=function(nombre,cat){
+    if(!cot||typeof cot.showModal!=="function"){abrir("Hola, vi su página web y quiero cotizar: "+nombre);return}
+    servElegido=nombre||"";var sv=document.getElementById("cot-serv"),sel=document.getElementById("cServ");
+    sv.hidden=!servElegido;sv.textContent=servElegido?"Servicio: "+servElegido:"";
+    if(cat){for(var i=0;i<sel.options.length;i++)if(sel.options[i].text===cat){sel.selectedIndex=i;break}}
+    document.getElementById("cAviso").textContent="";document.documentElement.classList.add("bloqueo");cot.showModal();document.getElementById("cNombre").focus()};
+  if(cot){var cerrarC=function(){if(cot.open)cot.close()};document.getElementById("cot-x").addEventListener("click",cerrarC);
+    cot.addEventListener("click",function(e){if(e.target===cot)cerrarC()});cot.addEventListener("close",function(){document.documentElement.classList.remove("bloqueo")})}
   if(f){f.addEventListener("submit",function(ev){ev.preventDefault();
     var n=document.getElementById("cNombre").value.trim(),s=document.getElementById("cServ").value,d=document.getElementById("cDir").value.trim(),m=document.getElementById("cMsg").value.trim(),av=document.getElementById("cAviso");
     if(!s){av.textContent="Elige el servicio que necesitas.";return}
     av.textContent="";
-    abrir("Hola"+(n?", soy "+n:"")+". Vi su página web y necesito: "+s+"."+(d?" Comuna o dirección: "+d+".":"")+(m?" "+m:""))})}
+    abrir("Hola"+(n?", soy "+n:"")+". Vi su página web y necesito: "+(servElegido||s)+"."+(d?" Comuna o dirección: "+d+".":"")+(m?" "+m:""));if(cot&&cot.open)setTimeout(function(){cot.close()},150)})}
   var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("visto");io.unobserve(x.target)}})},{threshold:.12}):null;
   document.querySelectorAll(".aparece").forEach(function(el){io?io.observe(el):el.classList.add("visto")});
   var y=document.getElementById("y");if(y)y.textContent=new Date().getFullYear();
@@ -359,7 +379,7 @@ html.bloqueo{overflow:hidden}
     var CLAVE="tecnifem-pop-visto",antes=null;
     var visto=function(){try{return sessionStorage.getItem(CLAVE)==="1"}catch(e){return false}};
     var marcar=function(){try{sessionStorage.setItem(CLAVE,"1")}catch(e){}};
-    var ocupado=function(){var a=document.activeElement;if(mm&&mm.classList.contains("abierto"))return true;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var as=document.querySelector(".asis");return !!(as&&!as.hidden&&as.offsetParent)};
+    var ocupado=function(){var a=document.activeElement;if(mm&&mm.classList.contains("abierto"))return true;if(cot&&cot.open)return true;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))return true;var as=document.querySelector(".asis");return !!(as&&!as.hidden&&as.offsetParent)};
     var salida=function(e){if(!e.relatedTarget&&e.clientY<=0)mostrar()};
     var mostrar=function(){if(visto()||pop.open)return;if(ocupado()){setTimeout(mostrar,4000);return}
       marcar();antes=document.activeElement;H.classList.add("bloqueo");pop.showModal();pop.querySelector(".pop-x").focus();document.removeEventListener("mouseout",salida)};
@@ -375,7 +395,7 @@ html.bloqueo{overflow:hidden}
 </script>
 <script>window.ASISTENTE = {"negocio": "Tecnifem", "persona": "Tecnifem", "wa": "56945213431", "boton": "¿Qué problema tienes?", "saludo": "Hola, soy el asistente de Tecnifem, mujeres que resuelven. ¿Qué necesitas?", "cuando": [{"t": "Hoy mismo", "m": "Lo necesito hoy."}, {"t": "Mañana", "m": "Lo necesito mañana."}, {"t": "Esta semana", "m": "Lo necesito esta semana."}, {"t": "Solo quiero cotizar", "m": "Por ahora solo quiero cotizar."}], "servicios": [{"n": "Fugas y reparaciones", "info": "Fugas, llaves, sifones, estanques de WC, destapes e instalación de artefactos sanitarios.", "opts": [], "kw": "gasfiter|arregl|repar|fuga|llave|sifon|wc|estanque|destap"}, {"n": "Calefont y gas", "info": "Reparación y mantención de calefont, redes de gas, medición de presión y planos de gas.", "opts": [], "kw": "calefon|agua caliente|termo|piloto|gas"}, {"n": "Redes de agua", "info": "Instalación y modificación de redes de agua en PPR, cobre y PVC.", "opts": [], "kw": "red|cañer|caner|ppr|cobre|pvc|soldadura"}, {"n": "Accesibilidad", "info": "Adecuaciones de baños y barras de seguridad para personas con movilidad reducida o discapacidad sensorial.", "opts": [], "kw": "barra|movilidad|discapacidad|adulto mayor|accesib"}, {"n": "Repuestos", "info": "Mándanos por WhatsApp una foto del repuesto o de tu calefont y te asesoramos para elegir el correcto.", "opts": [], "kw": "repuesto|producto|comprar|venden"}], "faq": [{"pri": true, "kw": "precio|valor|cuanto|costo|cobra|sale|presupuesto|cotiz", "r": "El valor depende del trabajo. Cuéntame qué pasa y te dejo el mensaje listo para pedir el presupuesto."}, {"kw": "donde|direccion|ubicacion|comuna|zona|sector|llegan|van a", "r": "Atendemos en Talca y alrededores. Escríbenos con tu comuna y te confirmamos."}, {"kw": "horario|hora|abren|atienden|sabado|domingo|noche|urgencia|emergencia|24", "r": "Atendemos los lunes de 10:00 a 23:00, de martes a viernes de 10:00 a 22:00 y los sábados de 10:00 a 12:00."}, {"kw": "pago|transferencia|efectivo|tarjeta|boleta|factura", "r": "La forma de pago se coordina directamente por WhatsApp."}, {"kw": "mujer|mujeres|chica|señora|femenin", "r": "Sí, Tecnifem es un equipo de mujeres gasfíter: mujeres que resuelven."}, {"kw": "garantia|seguro|confianza|quien|experiencia", "r": "Tecnifem tiene 5,0 en Google con 20 opiniones. Sus clientes destacan la rapidez, el buen trato y el profesionalismo."}]};</script>
 <script src="asistente.js" defer></script>
-<script src="contenido.js?v=8" defer></script>
+<script src="contenido.js?v=9" defer></script>
 <!-- contador de visitas -->
 <script>(function(){try{var L=localStorage,S=sessionStorage;if(location.search.indexOf('yo=1')>-1)L.setItem('soy-de-la-casa','1');
 if(L.getItem('soy-de-la-casa')||S.getItem('visita-contada'))return;S.setItem('visita-contada','1');

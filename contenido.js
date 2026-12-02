@@ -40,7 +40,7 @@
     if (c.instagram && $("v-ig")) $("v-ig").href = "https://www.instagram.com/" + c.instagram.replace(/^@/, "") + "/";
     if ($("v-tk")) { $("v-tk").hidden = !c.tiktok; if (c.tiktok) $("v-tk").href = "https://www.tiktok.com/@" + c.tiktok.replace(/^@/, ""); }
     var tk = $("c-tiktok");
-    if (tk) { tk.hidden = !c.tiktok; if (c.tiktok) { tk.href = "https://www.tiktok.com/@" + c.tiktok.replace(/^@/, ""); tk.textContent = "TikTok @" + c.tiktok.replace(/^@/, ""); } }
+    if (tk) { tk.hidden = !c.tiktok; if (c.tiktok) { tk.href = "https://www.tiktok.com/@" + c.tiktok.replace(/^@/, ""); tk.title = "TikTok @" + c.tiktok.replace(/^@/, ""); if (!tk.querySelector("svg")) tk.textContent = tk.title; } }
   }
 
   function pintarTextos(s) {
@@ -179,7 +179,9 @@
     var a = ev.target.closest("#s-lista [data-s]");
     if (!a) return;
     ev.preventDefault(); ev.stopImmediatePropagation();
-    abrirWA("Hola, vi su página web y quiero cotizar: " + a.getAttribute("data-s"));
+    var art = a.closest(".s-item"), cat = art && art.querySelector(".t-cat") ? art.querySelector(".t-cat").textContent : "";
+    if (window.abrirCotizar) window.abrirCotizar(a.getAttribute("data-s"), cat);
+    else abrirWA("Hola, vi su página web y quiero cotizar: " + a.getAttribute("data-s"));
   }, true);
 
   /* ---------- tienda ---------- */

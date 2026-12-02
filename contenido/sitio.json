@@ -3,28 +3,29 @@
     "texto": "⚡ Mujeres que resuelven · 5,0 ★ en Google · Talca y alrededores"
   },
   "portada": {
-    "etiqueta": "Gasfitería y calefont · Talca",
-    "titulo": "Mujeres que *resuelven*",
-    "bajada": "Somos un equipo de mujeres gasfíter en Talca. Reparamos fugas, calefont y redes de agua y gas a domicilio. Mándanos una foto del problema y coordinamos la visita.",
+    "etiqueta": "Servicios integrales",
+    "titulo": "Gasfitería en *general*",
+    "bajada": "Fugas, calefont, redes de agua y gas, artefactos sanitarios y destapes, a domicilio en Talca y alrededores. Mándanos una foto del problema y coordinamos la visita.",
     "foto": "assets/fotos/trabajo-demolicion.jpg",
-    "foto2": "assets/fotos/calefont-revision.jpg"
+    "foto2": "assets/fotos/calefont-revision.jpg",
+    "eslogan": "Mujeres que resuelven"
   },
   "nosotros": {
-    "titulo": "Hecho *por mujeres*",
-    "texto": "Somos un equipo de mujeres gasfíter en Talca. Llegamos a tu casa, revisamos con calma y te explicamos qué pasó y cómo lo vamos a resolver, antes de empezar.",
+    "titulo": "Quiénes *somos*",
+    "texto": "Tecnifem es un equipo de mujeres gasfíter de Talca. Trabajamos con agua, gas y calefont en casas, departamentos, locales, empresas e instituciones. Queremos que entiendas lo que pasa en tu casa: te explicamos el problema, cómo lo resolvemos y cómo cuidar tus instalaciones para que no vuelva a pasar.",
     "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
     "puntos": [
       {
-        "titulo": "Respondemos rápido.",
-        "texto": "Es lo que más destacan nuestros clientes en Google."
+        "titulo": "Equipo de mujeres.",
+        "texto": "Gasfíter mujeres, con el trato cercano que destacan nuestros clientes en Google."
       },
       {
-        "titulo": "Te explicamos todo.",
-        "texto": "Qué pasó, cómo lo arreglamos y cómo evitar que vuelva a pasar."
+        "titulo": "Hogares y empresas.",
+        "texto": "Atendemos casas y departamentos, y también empresas e instituciones."
       },
       {
-        "titulo": "Trabajo prolijo.",
-        "texto": "Lo dejamos funcionando y el lugar limpio."
+        "titulo": "Te enseñamos a cuidar tu casa.",
+        "texto": "Te damos consejos para que el problema no se repita."
       }
     ]
   },
