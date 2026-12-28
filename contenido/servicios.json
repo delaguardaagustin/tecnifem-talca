@@ -37,7 +37,7 @@
       "foto": "assets/fotos/trabajo-calefont-gas.jpg",
       "video": "https://www.instagram.com/reel/DZ_D29Xxso9/",
       "destacado": true,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Instalación de redes de agua",
@@ -145,7 +145,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Dibujo isométrico de planos de gas (Decreto 66 de la SEC)",
@@ -154,7 +154,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Modificación de redes de agua en PPR",
@@ -217,7 +217,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Trabajos en PVC",
@@ -307,7 +307,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Trabajos para Mercado Público",
