@@ -12,7 +12,7 @@
   },
   "nosotros": {
     "titulo": "Quiénes *somos*",
-    "texto": "Somos Tecnifem, mujeres gasfíter de Talca. Sabemos que no es fácil dejar entrar a tu casa a alguien que no conoces. Por eso trabajamos con calma y con respeto: te explicamos qué pasa con palabras simples, cómo lo vamos a resolver y qué puedes hacer para que no vuelva a pasar. Atendemos casas, departamentos, empresas e instituciones.",
+    "texto": "Somos Tecnifem, mujeres gasfíter de Talca. Sabemos que no es fácil dejar entrar a tu casa a alguien que no conoces. Por eso trabajamos con respeto y responsabilidad. Atendemos casas, departamentos, empresas e instituciones.",
     "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
     "puntos": [
       {
@@ -22,10 +22,6 @@
       {
         "titulo": "Te explicamos todo.",
         "texto": "Antes de empezar sabes qué pasa, qué vamos a hacer y cuánto cuesta."
-      },
-      {
-        "titulo": "Te orientamos aunque no vayamos.",
-        "texto": "Muchas veces, con una foto o una llamada, te decimos qué revisar y se resuelve ahí mismo."
       }
     ]
   },

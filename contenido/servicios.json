@@ -109,7 +109,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Reacondicionamiento de artefactos de agua y gas",
@@ -121,9 +121,9 @@
       "visible": true
     },
     {
-      "nombre": "Medición de pérdida de presión de gas con manómetro digital",
+      "nombre": "Medición de pérdida de presión de gas con manómetro",
       "categoria": "Calefont y gas",
-      "descripcion": "Revisión de la red de gas para detectar pérdidas de presión, con manómetro digital.",
+      "descripcion": "Revisión de la red de gas para detectar pérdidas de presión, con manómetro digital o manual.",
       "foto": "",
       "video": "",
       "destacado": false,
@@ -136,7 +136,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cálculo de potencia de gas",
