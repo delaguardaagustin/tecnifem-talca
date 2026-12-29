@@ -5,7 +5,7 @@
   "portada": {
     "etiqueta": "Servicios integrales",
     "titulo": "Gasfitería en *general*",
-    "bajada": "¿Una fuga, el calefont que no prende o un desagüe tapado? Mándanos una foto por WhatsApp: te decimos qué puede ser y coordinamos la visita a tu casa, en Talca y alrededores.",
+    "bajada": "¿Tienes una fuga, un calefont que no enciende o un desagüe tapado? Envíanos una foto por WhatsApp: revisamos de qué podría tratarse y coordinamos una visita a tu casa en Talca y alrededores.",
     "foto": "assets/fotos/trabajo-demolicion.jpg",
     "foto2": "assets/fotos/calefont-revision.jpg",
     "eslogan": "Mujeres que resuelven"
@@ -31,7 +31,7 @@
       "texto": "Cuéntanos qué pasa: una fuga, un destape, el calefont. Si puedes, manda una foto."
     },
     {
-      "titulo": "Te orientamos y agendamos",
+      "titulo": "Revisamos y agendamos",
       "texto": "Revisamos tu caso y coordinamos el día y la hora de la visita."
     },
     {
@@ -124,7 +124,7 @@
   "preguntas": [
     {
       "pregunta": "¿Cómo pido una visita?",
-      "respuesta": "Escríbenos por WhatsApp al +56 9 4521 3431, cuéntanos qué pasa y, si puedes, envía una foto. Con eso te orientamos y agendamos."
+      "respuesta": "Escríbenos por WhatsApp al +56 9 4521 3431, cuéntanos qué pasa y envíanos una foto, tu nombre y dirección. Con eso agendamos la visita."
     },
     {
       "pregunta": "¿En qué zona atienden?",
@@ -132,15 +132,11 @@
     },
     {
       "pregunta": "¿Atienden urgencias?",
-      "respuesta": "Escríbenos o llámanos: según la agenda del día te decimos a qué hora podemos ir. Atendemos de lunes a viernes hasta la noche y el sábado en la mañana."
-    },
-    {
-      "pregunta": "¿Me pueden orientar antes de ir?",
-      "respuesta": "Sí. Con una foto o una llamada muchas veces te decimos qué revisar, y si hace falta la visita, la coordinamos."
+      "respuesta": "Escríbenos o llámanos: según la agenda del día te decimos a qué hora podemos ir. Atendemos todos los días de 10:00 a 23:00."
     },
     {
       "pregunta": "¿Cuánto cuesta?",
-      "respuesta": "Depende del trabajo. Te damos el presupuesto al revisar tu caso, antes de empezar."
+      "respuesta": "Te damos un rango de precio del servicio, pero en terreno podemos darte un valor más preciso."
     },
     {
       "pregunta": "¿Trabajan con empresas o instituciones?",
@@ -152,8 +148,8 @@
     "whatsapp": "56945213431",
     "instagram": "tecnifem.cl",
     "tiktok": "tecnifem.cl",
-    "horario_corto": "Lunes, 10:00 a 23:00",
-    "horario_detalle": "Martes a viernes, 10:00 a 22:00 · Sábado, 10:00 a 12:00",
+    "horario_corto": "Todos los días, 10:00 a 23:00",
+    "horario_detalle": "Feriados y festivos: consultar disponibilidad",
     "zona": "Talca"
   },
   "confianza": {
