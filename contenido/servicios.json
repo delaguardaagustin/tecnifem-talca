@@ -13,6 +13,15 @@
       "visible": true
     },
     {
+      "nombre": "Destapes",
+      "categoria": "Destapes",
+      "descripcion": "Destape de lavamanos, lavaplatos, duchas y desagües cercanos.",
+      "foto": "",
+      "video": "",
+      "destacado": true,
+      "visible": true
+    },
+    {
       "nombre": "Reparación y mantención de calefont",
       "categoria": "Calefont y gas",
       "descripcion": "Revisamos, mantenemos y reparamos tu calefont para que vuelva a funcionar seguro.",
@@ -88,15 +97,6 @@
       "nombre": "Cambio de kit interno de estanque WC",
       "categoria": "Fugas y reparaciones",
       "descripcion": "Cambio del mecanismo interno del estanque cuando el WC pierde agua o no carga.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": true
-    },
-    {
-      "nombre": "Destapes locales",
-      "categoria": "Fugas y reparaciones",
-      "descripcion": "Destape de lavamanos, lavaplatos, duchas y desagües cercanos.",
       "foto": "",
       "video": "",
       "destacado": false,
