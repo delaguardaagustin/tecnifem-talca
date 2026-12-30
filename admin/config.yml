@@ -18,8 +18,8 @@ local_backend: true
 
 locale: es
 publish_mode: simple
-site_url: https://delaguardaagustin.github.io/tecnifem-talca/
-display_url: https://delaguardaagustin.github.io/tecnifem-talca/
+site_url: https://tecnifem.cl/
+display_url: https://tecnifem.cl/
 logo_url: ../assets/logo.jpg
 media_folder: assets/fotos
 public_folder: assets/fotos
