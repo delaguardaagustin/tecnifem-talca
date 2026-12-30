@@ -79,7 +79,7 @@
         "Eliminación de obstrucciones y raíces, según las condiciones de la instalación",
         "Limpieza de distintos puntos de descarga"
       ],
-      "foto": "",
+      "foto": "assets/fotos/gemini_generated_image_ed5ef98362f18566.jpeg",
       "video": "",
       "destacado": false,
       "visible": true
@@ -383,15 +383,6 @@
       "nombre": "Trabajos en PVC",
       "categoria": "Redes de agua",
       "descripcion": "Instalaciones y reparaciones en cañerías de PVC.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Adecuaciones para personas con discapacidad sensorial",
-      "categoria": "Accesibilidad",
-      "descripcion": "Adaptamos artefactos sanitarios para personas con discapacidad sensorial.",
       "foto": "",
       "video": "",
       "destacado": false,
