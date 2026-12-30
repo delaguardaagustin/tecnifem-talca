@@ -4,22 +4,6 @@
   "nota": "El valor depende del trabajo: te lo informamos por WhatsApp al revisar tu caso, antes de empezar.",
   "servicios": [
     {
-      "nombre": "Instalaciones de redes de agua y desagüe",
-      "categoria": "Redes de agua y desagüe",
-      "descripcion": "Realizamos instalaciones nuevas, ampliaciones, modificaciones y renovaciones de redes de agua potable y desagüe para hogares y pequeños negocios. Trabajamos con distintos materiales y soluciones de conexión, adaptándonos a las características de cada proyecto.",
-      "detalles": [
-        "Instalación de redes nuevas de agua",
-        "Instalaciones de cañerías en PPR, cobre y PVC",
-        "Instalación de redes nuevas de desagüe en PVC",
-        "Ampliación y modificación de redes existentes",
-        "Renovación de cañerías"
-      ],
-      "foto": "assets/fotos/gemini_generated_image_c20078ecb6be424b.jpeg",
-      "video": "",
-      "destacado": false,
-      "visible": true
-    },
-    {
       "nombre": "Gasfitería y reparaciones",
       "categoria": "Gasfitería",
       "descripcion": "Solucionamos problemas de gasfitería y realizamos reparaciones sanitarias para recuperar el correcto funcionamiento de tus instalaciones. Atendemos filtraciones, fallas en conexiones y otros problemas relacionados con las redes de agua de tu hogar o negocio.",
@@ -68,23 +52,6 @@
       "visible": true
     },
     {
-      "nombre": "Destapes profesionales",
-      "categoria": "Destapes",
-      "descripcion": "Realizamos destapes con maquinaria eléctrica profesional para solucionar obstrucciones en tuberías y sistemas de desagüe. Utilizamos equipos y accesorios especializados según el tipo de obstrucción y las características de cada instalación.",
-      "detalles": [
-        "Destape de lavamanos y lavaplatos",
-        "Destape de duchas y tinas",
-        "Destape de descargas de lavadoras",
-        "Destape de cañerías y desagües",
-        "Eliminación de obstrucciones y raíces, según las condiciones de la instalación",
-        "Limpieza de distintos puntos de descarga"
-      ],
-      "foto": "assets/fotos/gemini_generated_image_ed5ef98362f18566.jpeg",
-      "video": "",
-      "destacado": false,
-      "visible": true
-    },
-    {
       "nombre": "Artefactos sanitarios y grifería",
       "categoria": "Artefactos y grifería",
       "descripcion": "Instalamos, reemplazamos y realizamos mantenciones de artefactos sanitarios y griferías. Te ayudamos a renovar tus espacios, solucionar problemas de funcionamiento y mantener las conexiones de agua y desagüe en buenas condiciones.",
@@ -97,6 +64,39 @@
         "Instalaciones de agua y desagüe para lavadoras y lavaplatos"
       ],
       "foto": "assets/fotos/gemini_generated_image_932d74959959d869.jpeg",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Instalaciones de redes de agua y desagüe",
+      "categoria": "Redes de agua y desagüe",
+      "descripcion": "Realizamos instalaciones nuevas, ampliaciones, modificaciones y renovaciones de redes de agua potable y desagüe para hogares y pequeños negocios. Trabajamos con distintos materiales y soluciones de conexión, adaptándonos a las características de cada proyecto.",
+      "detalles": [
+        "Instalación de redes nuevas de agua",
+        "Instalaciones de cañerías en PPR, cobre y PVC",
+        "Instalación de redes nuevas de desagüe en PVC",
+        "Ampliación y modificación de redes existentes",
+        "Renovación de cañerías"
+      ],
+      "foto": "assets/fotos/gemini_generated_image_c20078ecb6be424b.jpeg",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Destapes profesionales",
+      "categoria": "Destapes",
+      "descripcion": "Realizamos destapes con maquinaria eléctrica profesional para solucionar obstrucciones en tuberías y sistemas de desagüe. Utilizamos equipos y accesorios especializados según el tipo de obstrucción y las características de cada instalación.",
+      "detalles": [
+        "Destape de lavamanos y lavaplatos",
+        "Destape de duchas y tinas",
+        "Destape de descargas de lavadoras",
+        "Destape de cañerías y desagües",
+        "Eliminación de obstrucciones y raíces, según las condiciones de la instalación",
+        "Limpieza de distintos puntos de descarga"
+      ],
+      "foto": "assets/fotos/gemini_generated_image_ed5ef98362f18566.jpeg",
       "video": "",
       "destacado": false,
       "visible": true
@@ -121,7 +121,7 @@
         "Conexiones y adaptaciones hidráulicas",
         "Mantención de conexiones y componentes"
       ],
-      "foto": "",
+      "foto": "assets/fotos/gemini_generated_image_d8d616c85b0fe8fd.jpeg",
       "video": "",
       "destacado": false,
       "visible": true
