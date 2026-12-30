@@ -157,5 +157,10 @@
         "texto": "Antes de empezar sabes qué pasa, qué vamos a hacer y cuánto cuesta."
       }
     ]
+  },
+  "ventana": {
+    "foto": "assets/fotos/trabajo-calefont-gas.jpg",
+    "titulo": "¿Necesitas un gasfíter *confiable?*",
+    "texto": "Mándanos una foto del problema por WhatsApp y coordinamos la visita en Talca y alrededores."
   }
 }

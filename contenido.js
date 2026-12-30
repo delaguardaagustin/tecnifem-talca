@@ -47,6 +47,7 @@
     if (s.aviso && s.aviso.texto) document.documentElement.style.setProperty("--aviso-txt", JSON.stringify(s.aviso.texto));
     if (s.aviso && s.aviso.texto === "") document.documentElement.style.setProperty("--aviso-txt", "none");
     if (s.portada) { txt("c-ojo", s.portada.etiqueta); txt("c-titulo", s.portada.titulo, true); txt("c-bajada", s.portada.bajada); img("c-foto", s.portada.foto); img("c-foto2", s.portada.foto2); txt("c-eslogan", s.portada.eslogan); }
+    if (s.ventana) { img("pop-foto", s.ventana.foto); txt("pop-tit", s.ventana.titulo, true); txt("pop-txt", s.ventana.texto); }
     var n = s.nosotros;
     if (n) {
       txt("n-titulo", n.titulo, true); txt("n-texto", n.texto); img("n-foto", n.foto);
