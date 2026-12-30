@@ -62,7 +62,7 @@
         "Inspección de instalaciones con sospecha de filtraciones",
         "Identificación de puntos de fuga para facilitar su reparación"
       ],
-      "foto": "",
+      "foto": "assets/fotos/gemini_generated_image_c6b3ee762409fb05.jpeg",
       "video": "",
       "destacado": false,
       "visible": true
@@ -177,15 +177,6 @@
       "categoria": "Fugas y reparaciones",
       "descripcion": "Arreglos e instalaciones de agua en casas, departamentos y locales.",
       "foto": "assets/fotos/trabajo-demolicion.jpg",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Destapes",
-      "categoria": "Destapes",
-      "descripcion": "Destape de lavamanos, lavaplatos, duchas y desagües cercanos.",
-      "foto": "",
       "video": "",
       "destacado": false,
       "visible": false
