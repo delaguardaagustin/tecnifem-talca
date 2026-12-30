@@ -105,7 +105,8 @@
   /* ---------- servicios ---------- */
   function iconoCategoria(cat) {
     var t = String(cat || "").toLowerCase();
-    if (/calefon|gas/.test(t)) return "fuego";
+    if (/gasfit/.test(t)) return "llave";
+    if (/calefon|\bgas\b/.test(t)) return "fuego";
     if (/red|agua|ca[ñn]er/.test(t)) return "tubo";
     if (/accesib|movilidad|discapac/.test(t)) return "acceso";
     if (/asesor|proyect|plano|mercado/.test(t)) return "plano";
@@ -156,7 +157,7 @@
         : '<div class="s-ilus s-ilus-' + ic + '"><svg aria-hidden="true"><use href="#i-' + ic + '"/></svg><span>' + esc(x.categoria || "") + "</span></div>";
       var emb = embedInstagram(x.video);
       var vbtn = x.video ? '<button type="button" class="s-video" data-video="' + esc(emb || x.video) + '" data-ext="' + (emb ? "" : "1") + '" aria-label="Ver video: ' + esc(x.nombre) + '"><svg aria-hidden="true"><use href="#play"/></svg>Ver video</button>' : "";
-      return '<article class="s-item"><div class="s-media">' + media + vbtn + '</div><div class="s-cuerpo"><span class="t-cat">' + esc(x.categoria || "") + "</span><h3>" + esc(x.nombre) + "</h3>" + (x.descripcion ? "<p>" + esc(x.descripcion) + "</p>" : "") + '<a class="s-cot" data-s="' + esc(x.nombre) + '" href="#">Cotizar por WhatsApp →</a></div></article>';
+      return '<article class="s-item"><div class="s-media">' + media + vbtn + '</div><div class="s-cuerpo"><span class="t-cat">' + esc(x.categoria || "") + "</span><h3>" + esc(x.nombre) + "</h3>" + (x.descripcion ? "<p>" + esc(x.descripcion) + "</p>" : "") + (x.detalles && x.detalles.length ? '<details class="s-det"><summary>Ver qué incluye</summary><ul>' + x.detalles.map(function (d) { return "<li>" + esc(d.detalle || d) + "</li>"; }).join("") + "</ul></details>" : "") + '<a class="s-cot" data-s="' + esc(x.nombre) + '" href="#">Cotizar por WhatsApp →</a></div></article>';
     }).join("");
   }
 

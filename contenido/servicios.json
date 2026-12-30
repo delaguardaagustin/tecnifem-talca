@@ -4,13 +4,183 @@
   "nota": "El valor depende del trabajo: te lo informamos por WhatsApp al revisar tu caso, antes de empezar.",
   "servicios": [
     {
+      "nombre": "Instalaciones de redes de agua y desagüe",
+      "categoria": "Redes de agua y desagüe",
+      "descripcion": "Realizamos instalaciones nuevas, ampliaciones, modificaciones y renovaciones de redes de agua potable y desagüe para hogares y pequeños negocios. Trabajamos con distintos materiales y soluciones de conexión, adaptándonos a las características de cada proyecto.",
+      "detalles": [
+        "Instalación de redes nuevas de agua",
+        "Instalaciones de cañerías en PPR, cobre y PVC",
+        "Instalación de redes nuevas de desagüe en PVC",
+        "Ampliación y modificación de redes existentes",
+        "Renovación de cañerías"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Gasfitería y reparaciones",
+      "categoria": "Gasfitería",
+      "descripcion": "Solucionamos problemas de gasfitería y realizamos reparaciones sanitarias para recuperar el correcto funcionamiento de tus instalaciones. Atendemos filtraciones, fallas en conexiones y otros problemas relacionados con las redes de agua de tu hogar o negocio.",
+      "detalles": [
+        "Reparación de filtraciones y fugas de agua",
+        "Reparación de cañerías y conexiones",
+        "Reparación y cambio de llaves de paso",
+        "Reparaciones sanitarias domiciliarias",
+        "Mantención de instalaciones de agua"
+      ],
+      "foto": "assets/fotos/trabajo-desague.jpg",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Reparación, mantención e instalación de calefont",
+      "categoria": "Calefont",
+      "descripcion": "En TECNIFEM somos especialistas en diagnóstico, reparación y mantención de calefont. Identificamos fallas, realizamos reparaciones y buscamos soluciones para recuperar el funcionamiento de tu equipo. Además, te facilitamos el proceso llevando el repuesto que tu calefont necesita. ¡Llevamos el repuesto que tu calefont necesita! Te ayudamos a identificar el componente adecuado para tu equipo y facilitamos su reparación.",
+      "detalles": [
+        "Diagnóstico de fallas",
+        "Mantención preventiva y correctiva",
+        "Cambio de componentes y repuestos",
+        "Instalación y reemplazo de calefont",
+        "Suministro y traslado de repuestos según el modelo de tu equipo"
+      ],
+      "foto": "assets/fotos/calefont-revision.jpg",
+      "video": "https://www.instagram.com/reel/DbYllBgxtsR/",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Detección de fugas con gas trazador",
+      "categoria": "Detección de fugas",
+      "descripcion": "Contamos con tecnología de detección mediante gas trazador para localizar fugas ocultas en instalaciones de agua. Este método permite investigar pérdidas difíciles de identificar, ayudando a encontrar el punto de fuga y orientar su reparación, evitando intervenciones innecesarias cuando las condiciones lo permiten.",
+      "detalles": [
+        "Detección de fugas mediante gas trazador",
+        "Localización de fugas ocultas",
+        "Detección de pérdidas de agua en cañerías",
+        "Inspección de instalaciones con sospecha de filtraciones",
+        "Identificación de puntos de fuga para facilitar su reparación"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Destapes profesionales",
+      "categoria": "Destapes",
+      "descripcion": "Realizamos destapes con maquinaria eléctrica profesional para solucionar obstrucciones en tuberías y sistemas de desagüe. Utilizamos equipos y accesorios especializados según el tipo de obstrucción y las características de cada instalación.",
+      "detalles": [
+        "Destape de lavamanos y lavaplatos",
+        "Destape de duchas y tinas",
+        "Destape de descargas de lavadoras",
+        "Destape de cañerías y desagües",
+        "Eliminación de obstrucciones y raíces, según las condiciones de la instalación",
+        "Limpieza de distintos puntos de descarga"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Artefactos sanitarios y grifería",
+      "categoria": "Artefactos y grifería",
+      "descripcion": "Instalamos, reemplazamos y realizamos mantenciones de artefactos sanitarios y griferías. Te ayudamos a renovar tus espacios, solucionar problemas de funcionamiento y mantener las conexiones de agua y desagüe en buenas condiciones.",
+      "detalles": [
+        "Instalación y cambio de WC",
+        "Instalación y cambio de lavamanos",
+        "Instalación y cambio de lavaplatos",
+        "Cambio de grifería de lavaplatos y lavamanos",
+        "Cambio de llaves de ducha",
+        "Instalaciones de agua y desagüe para lavadoras y lavaplatos"
+      ],
+      "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Instalación y mantención de sifones",
+      "categoria": "Artefactos y grifería",
+      "descripcion": "Instalamos, cambiamos y mantenemos sifones de lavamanos y lavaplatos.",
+      "foto": "assets/fotos/trabajo-canerias.jpg",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Bombas de agua y sistemas de filtración",
+      "categoria": "Bombas y filtros",
+      "descripcion": "Instalamos equipos y sistemas que ayudan a mejorar la presión y el suministro de agua, además de soluciones de filtración para distintas necesidades. Buscamos alternativas adecuadas para las características de cada instalación.",
+      "detalles": [
+        "Instalación de bombas presurizadoras",
+        "Soluciones para mejorar la presión de agua hacia calefont",
+        "Instalación de filtros de agua",
+        "Conexiones y adaptaciones hidráulicas",
+        "Mantención de conexiones y componentes"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Obras menores y servicios para el hogar",
+      "categoria": "Obras menores",
+      "descripcion": "Complementamos nuestros servicios técnicos con trabajos de instalación, reparación y mejoramiento del hogar. Ofrecemos soluciones prácticas para esos arreglos que ayudan a mantener tus espacios funcionales y en buenas condiciones.",
+      "detalles": [
+        "Instalación y cambio de chapas y cerraduras",
+        "Instalación de repisas y cuadros",
+        "Armado de muebles",
+        "Sellado de silicona en tinas",
+        "Cambio de enchufes",
+        "Trabajos eléctricos menores"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Accesibilidad y seguridad en el hogar",
+      "categoria": "Accesibilidad",
+      "descripcion": "Adaptamos espacios del hogar para mejorar la seguridad, comodidad y autonomía de personas mayores y personas con movilidad reducida. Realizamos adecuaciones en baños e instalamos elementos de apoyo que facilitan las actividades cotidianas y ayudan a prevenir accidentes.",
+      "detalles": [
+        "Adecuaciones de baños para personas con movilidad reducida",
+        "Instalación de barras de seguridad en duchas y tinas",
+        "Instalación de barras de apoyo junto al WC",
+        "Instalación de elementos de apoyo en distintos espacios del hogar",
+        "Adaptación de artefactos sanitarios para facilitar su uso"
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
+      "nombre": "Asesorías y proyectos",
+      "categoria": "Asesorías y proyectos",
+      "descripcion": "Entregamos orientación técnica para ayudarte a tomar mejores decisiones sobre el mantenimiento, reparación y funcionamiento de tus instalaciones y artefactos. También ofrecemos servicios para instituciones y organismos públicos, de acuerdo con sus requerimientos.",
+      "detalles": [
+        "Asesoría en repuestos: Te ayudamos a identificar y elegir el repuesto correcto para tu artefacto, considerando su modelo, características y compatibilidad.",
+        "Asesoría en mantenimiento básico del hogar: Te enseñamos tareas básicas de mantenimiento de instalaciones y artefactos para prevenir problemas, cuidar tus equipos y mantener tu hogar en buenas condiciones.",
+        "Trabajos para Mercado Público: Ofrecemos trabajos de instalaciones, reparaciones y mantenciones de agua y gas para instituciones y organismos que realizan sus compras y contrataciones mediante Mercado Público."
+      ],
+      "foto": "",
+      "video": "",
+      "destacado": false,
+      "visible": true
+    },
+    {
       "nombre": "Reparaciones generales de agua",
       "categoria": "Fugas y reparaciones",
       "descripcion": "Arreglos e instalaciones de agua en casas, departamentos y locales.",
       "foto": "assets/fotos/trabajo-demolicion.jpg",
       "video": "",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Destapes",
@@ -18,8 +188,8 @@
       "descripcion": "Destape de lavamanos, lavaplatos, duchas y desagües cercanos.",
       "foto": "",
       "video": "",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Reparación y mantención de calefont",
@@ -27,8 +197,8 @@
       "descripcion": "Revisamos, mantenemos y reparamos tu calefont para que vuelva a funcionar seguro.",
       "foto": "assets/fotos/calefont-revision.jpg",
       "video": "https://www.instagram.com/reel/DbYllBgxtsR/",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Reparación de fugas visibles",
@@ -36,8 +206,8 @@
       "descripcion": "Filtraciones a la vista en llaves, cañerías y artefactos: las ubicamos y las reparamos.",
       "foto": "assets/fotos/trabajo-desague.jpg",
       "video": "",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Instalación de redes de gas",
@@ -45,7 +215,7 @@
       "descripcion": "Instalamos redes de gas para los artefactos de tu casa o tu local.",
       "foto": "assets/fotos/trabajo-calefont-gas.jpg",
       "video": "https://www.instagram.com/reel/DZ_D29Xxso9/",
-      "destacado": true,
+      "destacado": false,
       "visible": false
     },
     {
@@ -54,8 +224,8 @@
       "descripcion": "Instalamos redes de agua fría y caliente.",
       "foto": "assets/fotos/canerias-calefont.jpg",
       "video": "",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Adecuaciones para personas con movilidad reducida",
@@ -63,8 +233,8 @@
       "descripcion": "Adaptamos baños y artefactos sanitarios para que sean seguros y fáciles de usar.",
       "foto": "",
       "video": "",
-      "destacado": true,
-      "visible": true
+      "destacado": false,
+      "visible": false
     },
     {
       "nombre": "Instalación de artefactos sanitarios",
@@ -73,16 +243,7 @@
       "foto": "assets/fotos/trabajo-lavamanos-dobles.jpg",
       "video": "",
       "destacado": false,
-      "visible": true
-    },
-    {
-      "nombre": "Cambio de sifón",
-      "categoria": "Fugas y reparaciones",
-      "descripcion": "Cambio de sifones de lavamanos y lavaplatos.",
-      "foto": "assets/fotos/trabajo-canerias.jpg",
-      "video": "",
-      "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cambio de llaves",
@@ -91,7 +252,7 @@
       "foto": "assets/fotos/lavamanos-instalado.jpg",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cambio de kit interno de estanque WC",
@@ -100,7 +261,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Restauración de artefactos",
@@ -118,7 +279,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Medición de pérdida de presión de gas con manómetro",
@@ -127,7 +288,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Medición de pérdida de presión de gas con manómetro manual",
@@ -163,7 +324,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Modificación de redes de agua en cobre",
@@ -172,7 +333,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Modificación de redes de agua en PVC",
@@ -181,7 +342,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Termofusión en PPR",
@@ -190,7 +351,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Soldadura fuerte a la plata",
@@ -199,7 +360,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Soldadura en agua",
@@ -208,7 +369,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Soldadura química con adhesivos",
@@ -226,7 +387,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Adecuaciones para personas con discapacidad sensorial",
@@ -235,7 +396,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Instalación de barras de seguridad",
@@ -244,7 +405,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cambio de enchufes",
@@ -253,7 +414,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Instalación de chapas",
@@ -262,7 +423,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Tabiquería falsa",
@@ -271,7 +432,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Reciclaje",
@@ -280,7 +441,7 @@
       "foto": "assets/fotos/video-pilas.jpg",
       "video": "https://www.instagram.com/reel/DbM8n93OzDE/",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Asesoría en repuestos",
@@ -289,7 +450,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Asesoría en mantenimiento básico del hogar",
@@ -298,7 +459,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     },
     {
       "nombre": "Cálculo de materiales",
@@ -316,7 +477,7 @@
       "foto": "",
       "video": "",
       "destacado": false,
-      "visible": true
+      "visible": false
     }
   ]
 }

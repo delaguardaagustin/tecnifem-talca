@@ -92,6 +92,7 @@ collections:
               - { label: Nombre, name: nombre, widget: string }
               - { label: Categoría, name: categoria, widget: string, hint: "Escríbala igual en los servicios de la misma categoría. Ej: Fugas y reparaciones, Calefont y gas, Redes de agua, Accesibilidad." }
               - { label: Descripción corta, name: descripcion, widget: text, required: false }
+              - { label: "Qué incluye (lista que se despliega)", name: detalles, widget: list, required: false, label_singular: trabajo, hint: "Aparece en la tarjeta como «Ver qué incluye».", field: { label: Trabajo, name: detalle, widget: string } }
               - { label: "Foto del servicio", name: foto, widget: image, choose_url: false, required: false, hint: "Una foto de un trabajo de este tipo. Si no sube una, se muestra un dibujo de la categoría." }
               - { label: "Video de Instagram", name: video, widget: string, required: false, hint: "Pegue el enlace del reel (en Instagram: ⋯ → Copiar enlace). Aparece un botón «Ver video» en la tarjeta." }
               - { label: "Principal (aparece primero)", name: destacado, widget: boolean, default: false, required: false }
