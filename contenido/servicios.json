@@ -326,51 +326,6 @@
       "visible": false
     },
     {
-      "nombre": "Modificación de redes de agua en PVC",
-      "categoria": "Redes de agua",
-      "descripcion": "Modificaciones y extensiones de redes de agua en PVC.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Termofusión en PPR",
-      "categoria": "Redes de agua",
-      "descripcion": "Uniones de cañerías de PPR por termofusión.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Soldadura fuerte a la plata",
-      "categoria": "Redes de agua",
-      "descripcion": "Soldadura fuerte con aleación de plata en cañerías de cobre.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Soldadura en agua",
-      "categoria": "Redes de agua",
-      "descripcion": "Soldadura de cañerías en redes de agua.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Soldadura química con adhesivos",
-      "categoria": "Redes de agua",
-      "descripcion": "Uniones con adhesivos para cañerías de PVC.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
       "nombre": "Trabajos en PVC",
       "categoria": "Redes de agua",
       "descripcion": "Instalaciones y reparaciones en cañerías de PVC.",
@@ -380,72 +335,9 @@
       "visible": false
     },
     {
-      "nombre": "Instalación de barras de seguridad",
-      "categoria": "Accesibilidad",
-      "descripcion": "Barras de seguridad en duchas, baños y otros espacios de la casa.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Cambio de enchufes",
-      "categoria": "Otros trabajos del hogar",
-      "descripcion": "Cambio de enchufes en la casa.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Instalación de chapas",
-      "categoria": "Otros trabajos del hogar",
-      "descripcion": "Instalación y cambio de chapas de puertas.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Tabiquería falsa",
-      "categoria": "Otros trabajos del hogar",
-      "descripcion": "Construcción de tabiquería falsa.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Reciclaje",
-      "categoria": "Otros trabajos del hogar",
-      "descripcion": "Reciclaje de artefactos y materiales.",
-      "foto": "assets/fotos/video-pilas.jpg",
-      "video": "https://www.instagram.com/reel/DbM8n93OzDE/",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Asesoría en repuestos",
-      "categoria": "Asesorías y proyectos",
-      "descripcion": "Te ayudamos a elegir el repuesto correcto para tu artefacto.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
       "nombre": "Asesoría en mantenimiento básico del hogar",
       "categoria": "Asesorías y proyectos",
       "descripcion": "Te enseñamos el mantenimiento básico para evitar problemas en casa.",
-      "foto": "",
-      "video": "",
-      "destacado": false,
-      "visible": false
-    },
-    {
-      "nombre": "Cálculo de materiales",
-      "categoria": "Asesorías y proyectos",
-      "descripcion": "Cálculo de los materiales que necesita tu obra o arreglo.",
       "foto": "",
       "video": "",
       "destacado": false,
