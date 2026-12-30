@@ -138,7 +138,8 @@ footer .col{display:grid;gap:8px}
 footer .logo-f{width:110px;margin-bottom:10px}
 footer a{text-decoration:none;color:var(--navy)}footer a:hover{color:var(--azul)}
 footer p{margin:0}
-footer small{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:16px;color:var(--suave)}
+footer small{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:16px;color:var(--suave);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
+footer .credito{color:var(--suave);font-size:.85rem}footer .credito b{color:var(--navy);letter-spacing:.02em}footer .credito:hover b{color:var(--azul)}
 .wa-flot{position:fixed;left:18px;bottom:18px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 26px -12px rgba(0,0,0,.6)}
 .wa-flot svg{width:32px;height:32px}
 .fab{position:fixed;right:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 20px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 16px 30px -12px rgba(0,0,0,.65)}
@@ -318,7 +319,7 @@ html.bloqueo{overflow:hidden}
   <div class="col"><img class="logo-f" src="assets/logo-tecnifem.png" alt="Tecnifem" loading="lazy"><p>Mujeres que resuelven. Agua, gas y calefont en Talca y alrededores, a domicilio.</p></div>
   <div class="col"><h4>Te ayudamos</h4><a href="tel:+56945213431">+56 9 4521 3431</a><a href="https://wa.me/56945213431" target="_blank" rel="noopener">WhatsApp</a><span>Talca y alrededores, a domicilio</span></div>
   <div class="col"><h4>Síguenos</h4><div class="redes"><a href="https://www.instagram.com/tecnifem.cl/" target="_blank" rel="noopener" aria-label="Instagram de Tecnifem" title="Instagram @tecnifem.cl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM12 3.6c2.7 0 3 0 4.1.1 2.7.1 3.9 1.4 4 4 .1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.6-1.3 3.9-4 4-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-3.9-1.4-4-4-.1-1.1-.1-1.4-.1-4.1s0-3 .1-4.1c.1-2.6 1.3-3.9 4-4 1.1-.1 1.4-.1 4.1-.1ZM12 2c-2.7 0-3.1 0-4.2.1C4.2 2.2 2.3 4.2 2.1 7.8 2 8.9 2 9.3 2 12s0 3.1.1 4.2c.2 3.6 2.2 5.5 5.7 5.7 1.1.1 1.5.1 4.2.1s3.1 0 4.2-.1c3.6-.2 5.5-2.2 5.7-5.7.1-1.1.1-1.5.1-4.2s0-3.1-.1-4.2c-.2-3.6-2.1-5.5-5.7-5.7C15.1 2 14.7 2 12 2Z"/></svg></a><a id="c-tiktok" href="https://www.tiktok.com/@tecnifem.cl" target="_blank" rel="noopener" aria-label="TikTok de Tecnifem" title="TikTok @tecnifem.cl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.3v13.4a2.8 2.8 0 1 1-2-2.7V9.3a6.1 6.1 0 1 0 5.3 6V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4V2Z"/></svg></a></div></div>
-  <small>&copy; <span id="y"></span> Tecnifem · Talca, Chile</small>
+  <small><span>&copy; <span id="y"></span> Tecnifem · Talca, Chile</span><a class="credito" href="https://sentry-code.cl/?ref=tecnifem" target="_blank" rel="noopener" title="SENTRY-CODE: páginas web y sistemas para negocios en Chile">Página diseñada por <b>SENTRY-CODE</b> · ¿Quieres una para tu negocio?</a></small>
 </div></footer>
 
 <div class="barra-movil">
