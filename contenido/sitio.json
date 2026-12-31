@@ -143,6 +143,11 @@
     "foto2": "assets/fotos/calefont-revision.jpg",
     "eslogan": "Mujeres que resuelven"
   },
+  "ventana": {
+    "foto": "assets/fotos/gemini_generated_image_76d6a6242b93d80a.jpeg",
+    "titulo": "¿Necesitas un gasfíter *confiable?*",
+    "texto": "Mándanos una foto del problema por WhatsApp y coordinamos la visita."
+  },
   "nosotros": {
     "titulo": "Quiénes *somos*",
     "texto": "Somos Tecnifem, mujeres gasfíter de Talca. Sabemos que no es fácil dejar entrar a tu casa a alguien que no conoces. Por eso trabajamos con respeto y responsabilidad. Atendemos casas, departamentos, empresas e instituciones.",
@@ -157,10 +162,5 @@
         "texto": "Antes de empezar sabes qué pasa, qué vamos a hacer y cuánto cuesta."
       }
     ]
-  },
-  "ventana": {
-    "foto": "assets/fotos/trabajo-calefont-gas.jpg",
-    "titulo": "¿Necesitas un gasfíter *confiable?*",
-    "texto": "Mándanos una foto del problema por WhatsApp y coordinamos la visita en Talca y alrededores."
   }
 }
